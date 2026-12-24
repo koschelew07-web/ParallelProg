@@ -5,7 +5,7 @@ Dыполнена **Program 1: Parallel Fractal Generation Using Threads**
 ## Среда
 
 - **Процессор:** Intel Core i5-1240P 
-- **ОС / Компилятор:** Windows `MSVC`, сборка `Release` (`-O3`, C++20)
+- **ОС / Компилятор:** Windows, `MSVC`, сборка `Release` (`-O3`, C++20)
 - **Параметры изображения:** `1200 × 800`, `maxIterations = 256`
 
 ## Пункт 1. Две нити (верх / низ)
